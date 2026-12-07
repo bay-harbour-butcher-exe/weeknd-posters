@@ -2,6 +2,10 @@
 
 A creative poster-shopping website designed to help customers discover, customize, and order posters through WhatsApp.
 
+## Live Demo
+
+[Visit Weeknd Posters](https://jovial-churros-f07e55.netlify.app/)
+
 ## About the Project
 
 Weeknd Posters is a web-based platform created for a poster-selling business. The website focuses on a visually engaging experience, making it easy for customers to explore different poster categories and place orders.
@@ -68,3 +72,4 @@ This project was developed as a practical web development project, focusing on f
 
 ### Poster Customization
 ![Customization Section](Screenshots/polariod%20customization.png)
+
