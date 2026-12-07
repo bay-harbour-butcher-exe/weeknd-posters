@@ -54,3 +54,17 @@ This project was developed as a practical web development project, focusing on f
 
 **Project:** Weeknd_Posters  
 **Developer:** Krithick Kumar
+
+## Website Screenshots
+
+### Homepage
+![Weeknd Posters Homepage](Screenshots/homescreen.png)
+
+### Browse by Genre
+![Genre Section](Screenshots/genre.png)
+
+### Custom Poster Ordering
+![Ordering Section](Screenshots/ordering%20section.png)
+
+### Poster Customization
+![Customization Section](Screenshots/polariod%20customization.png)
